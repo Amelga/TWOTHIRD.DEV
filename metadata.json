@@ -1,0 +1,8 @@
+{
+  "name": "TWOTHIRD.INK Accelerator",
+  "description": "A high-performance creative-tech career accelerator platform focusing on cohort-based bootcamps, studio mentorship, and portfolio curation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
